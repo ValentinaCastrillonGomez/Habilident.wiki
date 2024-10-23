@@ -3,11 +3,11 @@
 Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de consultorios odontológicos. Este manual te guiará a través de las funciones y características del programa.
 
 # Contenido de la Guía
-## Requisitos del Sistema
-## Instalación
-## Configuración Inicial
-## Funciones Principales
-## Mantenimiento y Soporte
+1. Requisitos del Sistema
+2. Instalación
+3. Configuración Inicial
+4. Funciones Principales
+5. Mantenimiento y Soporte
 ## 1. Requisitos del Sistema
 * Sistema Operativo: Windows 10 o superior / macOS 10.12 o superior
 * RAM: 4 GB mínimo

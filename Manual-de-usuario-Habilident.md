@@ -88,18 +88,48 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ## **3. Gestión de Roles**
 
-### **Ver Inventario**
-1. En el menú principal, selecciona **Gestión de Materiales e Insumos**.
-2. Aquí podrás ver una lista completa de los materiales e insumos disponibles, incluyendo su cantidad actual y fecha de vencimiento.
+### **Crear un Nuevo Rol**
+1. En la barra de navegación, selecciona **Roles**.
 
-### **Registrar Nuevos Materiales**
-1. Haz clic en **Nuevo Material**.
-2. Completa la información del material: **Nombre**, **Cantidad**, **Fecha de vencimiento**, etc.
-3. Haz clic en **Guardar** para registrar el material en el inventario.
+![image](https://github.com/user-attachments/assets/739703c3-f22a-4abd-9272-8e46fd13d53e)
 
-### **Actualizar Inventario**
-1. Para actualizar la cantidad de un material, busca el material en la lista y haz clic en **editar**.
-2. Modifica la cantidad y haz clic en **Guardar**.
+2. Haz clic en **Añadir rol**.
+
+![image](https://github.com/user-attachments/assets/2792804e-79ab-420a-a78d-f56f0836f48e)
+
+3. Completa los campos requeridos.
+
+![image](https://github.com/user-attachments/assets/3b5dac77-64df-4833-b537-a304ddef6860)
+
+4. Haz clic en **Guardar** para crear el rol.
+
+![image](https://github.com/user-attachments/assets/82824c9e-7a11-455d-a279-d0e08ecaafc6)
+
+### **Modificar un Usuario Existente**
+1. Accede a la lista de roles desde **Roles**.
+
+![image](https://github.com/user-attachments/assets/e63df6a0-a517-49ca-9e53-d6a0828d2bcf)
+
+2. Busca el usuario que deseas modificar y haz clic en el ícono de **Actualizar**.
+
+![image](https://github.com/user-attachments/assets/61ae97c5-e261-4cac-919f-2bd9b51ad2b1)
+
+3. Realiza los cambios necesarios y haz clic en **Guardar**.
+
+![image](https://github.com/user-attachments/assets/05c3b043-a7c5-4dfc-918c-09b083782c66)
+
+### **Eliminar un Usuario**
+1. Accede a la lista de roles desde **Roles**.
+
+![image](https://github.com/user-attachments/assets/e63df6a0-a517-49ca-9e53-d6a0828d2bcf)
+
+2. Haz clic en el ícono de **eliminar** junto al rol que deseas eliminar.
+
+![image](https://github.com/user-attachments/assets/8ab2e93f-c93e-4ef7-aaf2-74ee8666ab2d)
+
+3. Confirma la eliminación cuando se te solicite.
+
+![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
 
 ---
 

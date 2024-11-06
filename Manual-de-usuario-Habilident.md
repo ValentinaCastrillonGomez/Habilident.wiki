@@ -4,37 +4,19 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ## **Índice**
 
-1. [Acceso al Sistema](#acceso-al-sistema)
-   - Ingreso al sistema
-   - Recuperación de contraseña
-   - Perfil de usuario y permisos
+1. Acceso al Sistema
 
-2. [Gestión de Usuarios](#gestión-de-usuarios)
-   - Crear un nuevo usuario
-   - Modificar un usuario existente
-   - Eliminar un usuario
+2. Gestión de Usuarios
 
-3. [Gestión de Materiales e Insumos](#gestión-de-materiales-e-insumos)
-   - Ver inventario
-   - Registrar nuevos materiales
-   - Actualizar el inventario
+3. Gestión de Roles
 
-4. [Gestión de Reportes y Documentos](#gestión-de-reportes-y-documentos)
-   - Generar un reporte
-   - Exportar reportes a PDF/Excel
-   - Visualizar reportes anteriores
+4. Gestión de Parametros
 
-5. [Gestión de Alarmas](#gestión-de-alarmas)
-   - Crear una nueva alarma
-   - Ver alarmas activas
-   - Modificar o eliminar alarmas
+5. Gestión de Formatos 
 
-6. [Gestión de Registros](#gestión-de-registros)
-   - Registro de diagnóstico ambiental y sanitario
-   - Registro de temperatura y humedad
-   - Registro de mantenimiento y esterilización
+6. Gestión de Reportes
 
----
+7. Gestión de Alarmas
 
 ## **1. Acceso al Sistema**
 

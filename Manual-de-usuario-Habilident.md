@@ -84,6 +84,16 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
 
+### **Buscar un Usuario**
+
+1. Accede a la lista de usuarios desde **Usuarios**.
+
+![image](https://github.com/user-attachments/assets/9d15fdf8-52e5-4064-aeb8-b65e58923d95)
+
+2. Buscar el usuario por el nombre 
+
+![image](https://github.com/user-attachments/assets/e3ef47ec-0b64-4f74-b97e-b79666f512be)
+
 ---
 
 ## **3. Gestión de Roles**
@@ -131,6 +141,15 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
 
+### **Buscar un Rol**
+
+1. Accede a la lista de usuarios desde **Usuarios**.
+
+![image](https://github.com/user-attachments/assets/e63df6a0-a517-49ca-9e53-d6a0828d2bcf)
+
+2. Buscar el rol por el nombre 
+
+![image](https://github.com/user-attachments/assets/d4dc6c6e-d7ae-41fc-ae04-5211e01ffa6d)
 ---
 
 ## **3. Gestión de Parametros**
@@ -177,6 +196,19 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 3. Confirma la eliminación cuando se te solicite.
 
 ![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
+
+### **Buscar un Parametro**
+
+1. Accede a la lista de parametros desde **Parametros**.
+
+![image](https://github.com/user-attachments/assets/36248e31-25a6-47c0-ab64-8828426b6600)
+
+2. Buscar el parametro por el nombre 
+
+![image](https://github.com/user-attachments/assets/d4dc6c6e-d7ae-41fc-ae04-5211e01ffa6d)
+
+![image](https://github.com/user-attachments/assets/17a12328-2f9b-4fbc-8f3e-64570d9693eb)
+
 
 ---
 

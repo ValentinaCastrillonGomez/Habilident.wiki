@@ -214,17 +214,21 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ### **Generar un Formato**
 1. En el menú seleccionar **Formatos**.
+
 ![image](https://github.com/user-attachments/assets/73447000-df59-43dd-915b-fe42e3e730ab)
 
 2. Seleccionar el botón **Añadir formato**
+
 ![image](https://github.com/user-attachments/assets/7f65351d-48c4-4081-a563-ab20443a918f)
 
 3. Se coloca el nombre del Formato 
+
 ![image](https://github.com/user-attachments/assets/bd0ab6c9-8335-4d61-893b-b1a2cd15d784)
 
 4. Se pueden añadir filas, ya sean campos, textos o tablas 
 
 ![image](https://github.com/user-attachments/assets/73d64e3d-ee57-416f-a7f8-e508a9fba41f)
+
 5. Se pueden anadir campos ya sean texto, numero, listas desplegables y fecha 
 
 ![image](https://github.com/user-attachments/assets/f77fcbe7-3158-48b5-b23e-7f3e39ac4547)
@@ -236,17 +240,21 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 ### **Modificar campos del formato**
 
 1. Selecciono el formato y selecciono el boton **Actualizar**
+
 ![image](https://github.com/user-attachments/assets/abc4537a-6508-4390-9e15-28fa4c102bc2)
 
 2. Agrego las filas o campos que deseo agregar 
+
 ![image](https://github.com/user-attachments/assets/8eceff20-4df8-49b7-9d1a-1e7a222f938a)
 
 3. Selecciono el boton *Guardar** con las nuevas modificaciones del formato
+
 ![image](https://github.com/user-attachments/assets/8eceff20-4df8-49b7-9d1a-1e7a222f938a)
 
 ### **Eliminar Formato**
 
 1. Selecciono el formato y selecciono el boton **Eliminar**
+
 ![image](https://github.com/user-attachments/assets/e5526fc9-64b1-463f-8c99-358314ec12e5)
 
 2. Confirma la eliminación cuando se te solicite.
@@ -255,40 +263,50 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ### **Generar Registros al formato**
 1. Selecciono el formato para crear registros 
+
 ![image](https://github.com/user-attachments/assets/500c32e8-adba-4a8a-bbed-65023c1cf2f0)
 
 2. Selecciono el boton **Añadir registros**
+
 ![image](https://github.com/user-attachments/assets/1e83af28-a7a8-42d6-a27f-5153797cfe3c)
 
-3. Registro la información y selecciono el boton *Guardar**
+3. Registro la información y selecciono el boton **Guardar**
+
 ![image](https://github.com/user-attachments/assets/feebd41b-1b72-41ad-8f31-f4008d2583ed)
 
 4. La información debe estar guardada para el formato. 
 
 ### **Actualizar Registros al formato**
 1. Selecciono el formato para modificar registros 
+
 ![image](https://github.com/user-attachments/assets/500c32e8-adba-4a8a-bbed-65023c1cf2f0)
 
 2. El registro que deseo modificar, seleccionar el botón **Actualizar**
+
 ![image](https://github.com/user-attachments/assets/e0af9f82-c3b0-4b9f-bc46-478c66677400)
 
 3. Modifico la información y selecciono el boton **Guardar**
+
 ![image](https://github.com/user-attachments/assets/feebd41b-1b72-41ad-8f31-f4008d2583ed)
 
 4. La información debe estar actualizada para el formato. 
 
 ### **Imprimir Registros al formato**
 1. Selecciono el formato  
+
 ![image](https://github.com/user-attachments/assets/500c32e8-adba-4a8a-bbed-65023c1cf2f0)
 
 2. El registro que deseo imprimir, seleccionar el botón **Imprimir**
+
 ![image](https://github.com/user-attachments/assets/7a47aa9e-92c6-4745-bfa2-c0261433dbdc)
 
 3. Se abre la información para imprimir el registro y guardarlo en pdf. 
+
 ![image](https://github.com/user-attachments/assets/c3b575cf-3b9a-46b1-825b-10b72d836e58)
 
-### **Buscar Regristros del Formato**
-1. Accede a la lista de resgitros desde **Formatos**.
+### **Buscar Registros del Formato**
+
+1. Accede a la lista de registros desde **Formatos**.
 
 ![image](https://github.com/user-attachments/assets/83323c64-065c-4046-ab34-dbcd02190f30)
 
@@ -298,15 +316,14 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ![image](https://github.com/user-attachments/assets/488abff6-643d-4fd7-bcec-c32cff853980)
 
-
-
 ### **Exportar Reportes**
-1. Después de generar un reporte, haz clic en el botón **Exportar**.
-2. Selecciona el formato en que deseas exportarlo (PDF o Excel).
 
-### **Ver Reportes Anteriores**
-1. En la sección de **Reportes** puedes consultar los reportes generados previamente.
-2. Puedes filtrar por fechas o tipo de reporte.
+1. Después de generar un Formato, seleccionar en el menú **Reportes**
+
+![image](https://github.com/user-attachments/assets/38dad62f-b5b2-403b-bb20-0def587abbc1)
+
+
+2. Selecciona el formato en que deseas exportarlo PDF.
 
 ---
 
@@ -327,21 +344,6 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ---
 
-## **6. Gestión de Registros**
-
-### **Registro de Diagnóstico Ambiental y Sanitario**
-1. En la sección de **Registros**, selecciona **Diagnóstico Ambiental**.
-2. Completa los campos requeridos y haz clic en **Guardar**.
-
-### **Registro de Temperatura y Humedad**
-1. En la sección **Registros**, selecciona **Temperatura y Humedad**.
-2. Ingresa los valores de temperatura y humedad del día.
-3. Haz clic en **Guardar**.
-
-### **Registro de Mantenimiento y Esterilización**
-1. En la sección de **Registros**, selecciona **Mantenimiento** o **Esterilización**.
-2. Completa los campos con los detalles del mantenimiento o proceso de esterilización realizado.
-3. Haz clic en **Guardar**.
 
 
 

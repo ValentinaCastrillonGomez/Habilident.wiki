@@ -34,31 +34,59 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ![image](https://github.com/user-attachments/assets/c3b8197f-980f-4a36-9925-fcbc3c19c2ba)
 
-5. Si deseas salir de la aplicaición debe seleccionar el botón **Cerrar Sesión** y redireccionara a la ventana de inicio. 
+5. Si deseas salir de la aplicación debe seleccionar el botón **Cerrar Sesión** y redireccionara a la ventana de inicio. 
 
 ![image](https://github.com/user-attachments/assets/41838a1e-fd74-49d0-91ec-2dfee9d8f78b)
 
 ## **2. Gestión de Usuarios**
 
 ### **Crear un Nuevo Usuario**
-1. En la barra de navegación, selecciona **Gestión de Usuarios**.
-2. Haz clic en **Nuevo Usuario**.
-3. Completa los campos requeridos: **Nombre**, **Correo electrónico**, **Rol** y **Contraseña**.
+1. En la barra de navegación, selecciona **Usuarios**.
+
+![image](https://github.com/user-attachments/assets/18fd9648-5d13-4bba-b5fe-a78cffde74e6)
+
+2. Haz clic en **Añadir usuario**.
+
+![image](https://github.com/user-attachments/assets/20a32bea-7060-4e0a-8efb-d4a4f8d38c9e)
+
+3. Completa los campos requeridos.
+
+![image](https://github.com/user-attachments/assets/0a67bd04-25e9-4d99-a721-5d6f72e306fe)
+
 4. Haz clic en **Guardar** para crear el usuario.
 
+![image](https://github.com/user-attachments/assets/82824c9e-7a11-455d-a279-d0e08ecaafc6)
+
 ### **Modificar un Usuario Existente**
-1. Accede a la lista de usuarios desde **Gestión de Usuarios**.
-2. Busca el usuario que deseas modificar y haz clic en el ícono de **editar**.
+1. Accede a la lista de usuarios desde **Usuarios**.
+
+![image](https://github.com/user-attachments/assets/9d15fdf8-52e5-4064-aeb8-b65e58923d95)
+
+2. Busca el usuario que deseas modificar y haz clic en el ícono de **Actualizar**.
+
+![image](https://github.com/user-attachments/assets/7e9f2d13-338c-4e84-a1ba-d112c79bcb21)
+
 3. Realiza los cambios necesarios y haz clic en **Guardar**.
 
+![image](https://github.com/user-attachments/assets/8faec40e-ecd2-4b00-b5c2-ce247b413587)
+
+
 ### **Eliminar un Usuario**
-1. Accede a la lista de usuarios.
+1. Accede a la lista de usuarios desde **Usuarios**.
+
+![image](https://github.com/user-attachments/assets/9d15fdf8-52e5-4064-aeb8-b65e58923d95)
+
 2. Haz clic en el ícono de **eliminar** junto al usuario que deseas eliminar.
+
+![image](https://github.com/user-attachments/assets/ab8b61e4-8d93-49fe-902a-1bed963dc72b)
+
 3. Confirma la eliminación cuando se te solicite.
+
+![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
 
 ---
 
-## **3. Gestión de Materiales e Insumos**
+## **3. Gestión de Roles**
 
 ### **Ver Inventario**
 1. En el menú principal, selecciona **Gestión de Materiales e Insumos**.

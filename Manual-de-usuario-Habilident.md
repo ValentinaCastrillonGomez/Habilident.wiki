@@ -152,7 +152,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 ![image](https://github.com/user-attachments/assets/d4dc6c6e-d7ae-41fc-ae04-5211e01ffa6d)
 ---
 
-## **3. Gestión de Parametros**
+## **4. Gestión de Parametros**
 
 ### **Crear un Nuevo Parametro**
 1. En la barra de navegación, selecciona **Parametros**.
@@ -212,11 +212,95 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ---
 
+## **5. Gestión de Formatos **
 
-### **Generar un Reporte**
-1. En el menú de **Reportes**, selecciona el tipo de reporte que deseas generar (por ejemplo, **Reporte de Esterilización**).
-2. Selecciona las fechas y otros parámetros de búsqueda.
-3. Haz clic en **Generar Reporte**.
+### **Generar un Formato**
+1. En el menú seleccionar **Formatos**.
+![image](https://github.com/user-attachments/assets/73447000-df59-43dd-915b-fe42e3e730ab)
+
+2. Seleccionar el botón **Añadir formato**
+![image](https://github.com/user-attachments/assets/7f65351d-48c4-4081-a563-ab20443a918f)
+
+3. Se coloca el nombre del Formato 
+![image](https://github.com/user-attachments/assets/bd0ab6c9-8335-4d61-893b-b1a2cd15d784)
+
+4. Se pueden añadir filas, ya sean campos, textos o tablas 
+
+![image](https://github.com/user-attachments/assets/73d64e3d-ee57-416f-a7f8-e508a9fba41f)
+5. Se pueden anadir campos ya sean texto, numero, listas desplegables y fecha 
+
+![image](https://github.com/user-attachments/assets/f77fcbe7-3158-48b5-b23e-7f3e39ac4547)
+
+6. Seleccionando los campos y filas que quiero que teng mi formato, selecciono el botón **Guardar**
+
+![image](https://github.com/user-attachments/assets/33cdd881-6522-47c9-a7ce-853473f6dbf7)
+
+### **Modificar campos del formato**
+
+1. Selecciono el formato y selecciono el boton **Actualizar**
+![image](https://github.com/user-attachments/assets/abc4537a-6508-4390-9e15-28fa4c102bc2)
+
+2. Agrego las filas o campos que deseo agregar 
+![image](https://github.com/user-attachments/assets/8eceff20-4df8-49b7-9d1a-1e7a222f938a)
+
+3. Selecciono el boton *Guardar** con las nuevas modificaciones del formato
+![image](https://github.com/user-attachments/assets/8eceff20-4df8-49b7-9d1a-1e7a222f938a)
+
+### **Eliminar Formato**
+
+1. Selecciono el formato y selecciono el boton **Eliminar**
+![image](https://github.com/user-attachments/assets/e5526fc9-64b1-463f-8c99-358314ec12e5)
+
+2. Confirma la eliminación cuando se te solicite.
+
+![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
+
+### **Generar Registros al formato**
+1. Selecciono el formato para crear registros 
+![image](https://github.com/user-attachments/assets/500c32e8-adba-4a8a-bbed-65023c1cf2f0)
+
+2. Selecciono el boton **Añadir registros**
+![image](https://github.com/user-attachments/assets/1e83af28-a7a8-42d6-a27f-5153797cfe3c)
+
+3. Registro la información y selecciono el boton *Guardar**
+![image](https://github.com/user-attachments/assets/feebd41b-1b72-41ad-8f31-f4008d2583ed)
+
+4. La información debe estar guardada para el formato. 
+
+### **Actualizar Registros al formato**
+1. Selecciono el formato para modificar registros 
+![image](https://github.com/user-attachments/assets/500c32e8-adba-4a8a-bbed-65023c1cf2f0)
+
+2. El registro que deseo modificar, seleccionar el botón **Actualizar**
+![image](https://github.com/user-attachments/assets/e0af9f82-c3b0-4b9f-bc46-478c66677400)
+
+3. Modifico la información y selecciono el boton **Guardar**
+![image](https://github.com/user-attachments/assets/feebd41b-1b72-41ad-8f31-f4008d2583ed)
+
+4. La información debe estar actualizada para el formato. 
+
+### **Imprimir Registros al formato**
+1. Selecciono el formato  
+![image](https://github.com/user-attachments/assets/500c32e8-adba-4a8a-bbed-65023c1cf2f0)
+
+2. El registro que deseo imprimir, seleccionar el botón **Imprimir**
+![image](https://github.com/user-attachments/assets/7a47aa9e-92c6-4745-bfa2-c0261433dbdc)
+
+3. Se abre la información para imprimir el registro y guardarlo en pdf. 
+![image](https://github.com/user-attachments/assets/c3b575cf-3b9a-46b1-825b-10b72d836e58)
+
+### **Buscar Regristros del Formato**
+1. Accede a la lista de resgitros desde **Formatos**.
+
+![image](https://github.com/user-attachments/assets/83323c64-065c-4046-ab34-dbcd02190f30)
+
+2. Buscar el registro la fecha de registro
+
+![image](https://github.com/user-attachments/assets/cdd7eaaf-79e9-4ce9-9119-7823857812c1)
+
+![image](https://github.com/user-attachments/assets/488abff6-643d-4fd7-bcec-c32cff853980)
+
+
 
 ### **Exportar Reportes**
 1. Después de generar un reporte, haz clic en el botón **Exportar**.

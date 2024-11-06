@@ -2,18 +2,142 @@
 
 Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de consultorios odontológicos. Este manual te guiará a través de las funciones y características del programa.
 
-# Contenido de la Guía
-1. Requisitos del Sistema
-2. Instalación
-3. Configuración Inicial
-4. Funciones Principales
-5. Mantenimiento y Soporte
-## 1. Requisitos del Sistema
-* Sistema Operativo: Windows 10 o superior / macOS 10.12 o superior
-* RAM: 4 GB mínimo
-* Espacio en Disco: 500 MB disponible
-* Conexión a Internet: Recomendado para actualizaciones
+## **Índice**
 
+1. [Acceso al Sistema](#acceso-al-sistema)
+   - Ingreso al sistema
+   - Recuperación de contraseña
+   - Perfil de usuario y permisos
+
+2. [Gestión de Usuarios](#gestión-de-usuarios)
+   - Crear un nuevo usuario
+   - Modificar un usuario existente
+   - Eliminar un usuario
+
+3. [Gestión de Materiales e Insumos](#gestión-de-materiales-e-insumos)
+   - Ver inventario
+   - Registrar nuevos materiales
+   - Actualizar el inventario
+
+4. [Gestión de Reportes y Documentos](#gestión-de-reportes-y-documentos)
+   - Generar un reporte
+   - Exportar reportes a PDF/Excel
+   - Visualizar reportes anteriores
+
+5. [Gestión de Alarmas](#gestión-de-alarmas)
+   - Crear una nueva alarma
+   - Ver alarmas activas
+   - Modificar o eliminar alarmas
+
+6. [Gestión de Registros](#gestión-de-registros)
+   - Registro de diagnóstico ambiental y sanitario
+   - Registro de temperatura y humedad
+   - Registro de mantenimiento y esterilización
+
+---
+
+## **1. Acceso al Sistema**
+
+### **Ingreso al sistema**
+1. Abre tu navegador web y navega a la URL del sistema.
+2. Ingresa tu **nombre de usuario** y **contraseña** en los campos correspondientes.
+3. Haz clic en el botón **Iniciar sesión**.
+4. Si tus datos son correctos, serás redirigido a la página principal del sistema.
+
+### **Recuperación de Contraseña**
+Si has olvidado tu contraseña, sigue estos pasos:
+1. En la página de inicio de sesión, haz clic en el enlace **¿Olvidaste tu contraseña?**.
+2. Ingresa tu **correo electrónico** registrado.
+3. Recibirás un correo con un enlace para restablecer tu contraseña.
+
+---
+
+## **2. Gestión de Usuarios**
+
+### **Crear un Nuevo Usuario**
+1. En la barra de navegación, selecciona **Gestión de Usuarios**.
+2. Haz clic en **Nuevo Usuario**.
+3. Completa los campos requeridos: **Nombre**, **Correo electrónico**, **Rol** y **Contraseña**.
+4. Haz clic en **Guardar** para crear el usuario.
+
+### **Modificar un Usuario Existente**
+1. Accede a la lista de usuarios desde **Gestión de Usuarios**.
+2. Busca el usuario que deseas modificar y haz clic en el ícono de **editar**.
+3. Realiza los cambios necesarios y haz clic en **Guardar**.
+
+### **Eliminar un Usuario**
+1. Accede a la lista de usuarios.
+2. Haz clic en el ícono de **eliminar** junto al usuario que deseas eliminar.
+3. Confirma la eliminación cuando se te solicite.
+
+---
+
+## **3. Gestión de Materiales e Insumos**
+
+### **Ver Inventario**
+1. En el menú principal, selecciona **Gestión de Materiales e Insumos**.
+2. Aquí podrás ver una lista completa de los materiales e insumos disponibles, incluyendo su cantidad actual y fecha de vencimiento.
+
+### **Registrar Nuevos Materiales**
+1. Haz clic en **Nuevo Material**.
+2. Completa la información del material: **Nombre**, **Cantidad**, **Fecha de vencimiento**, etc.
+3. Haz clic en **Guardar** para registrar el material en el inventario.
+
+### **Actualizar Inventario**
+1. Para actualizar la cantidad de un material, busca el material en la lista y haz clic en **editar**.
+2. Modifica la cantidad y haz clic en **Guardar**.
+
+---
+
+## **4. Gestión de Reportes y Documentos**
+
+### **Generar un Reporte**
+1. En el menú de **Reportes**, selecciona el tipo de reporte que deseas generar (por ejemplo, **Reporte de Esterilización**).
+2. Selecciona las fechas y otros parámetros de búsqueda.
+3. Haz clic en **Generar Reporte**.
+
+### **Exportar Reportes**
+1. Después de generar un reporte, haz clic en el botón **Exportar**.
+2. Selecciona el formato en que deseas exportarlo (PDF o Excel).
+
+### **Ver Reportes Anteriores**
+1. En la sección de **Reportes** puedes consultar los reportes generados previamente.
+2. Puedes filtrar por fechas o tipo de reporte.
+
+---
+
+## **5. Gestión de Alarmas**
+
+### **Crear una Nueva Alarma**
+1. En el menú de **Alarmas**, selecciona **Nueva Alarma**.
+2. Establece el tipo de alarma (por ejemplo, **Temperatura alta**) y define las condiciones (por ejemplo, **superior a 30°C**).
+3. Define la fecha y hora en que debe activarse la alarma.
+4. Haz clic en **Guardar**.
+
+### **Ver Alarmas Activas**
+1. En la sección **Alarmas**, podrás ver todas las alarmas activas, incluyendo el estado y el tiempo restante.
+
+### **Modificar o Eliminar Alarmas**
+1. Para modificar una alarma, haz clic en **editar** junto a la alarma que deseas modificar.
+2. Para eliminar una alarma, haz clic en **eliminar**.
+
+---
+
+## **6. Gestión de Registros**
+
+### **Registro de Diagnóstico Ambiental y Sanitario**
+1. En la sección de **Registros**, selecciona **Diagnóstico Ambiental**.
+2. Completa los campos requeridos y haz clic en **Guardar**.
+
+### **Registro de Temperatura y Humedad**
+1. En la sección **Registros**, selecciona **Temperatura y Humedad**.
+2. Ingresa los valores de temperatura y humedad del día.
+3. Haz clic en **Guardar**.
+
+### **Registro de Mantenimiento y Esterilización**
+1. En la sección de **Registros**, selecciona **Mantenimiento** o **Esterilización**.
+2. Completa los campos con los detalles del mantenimiento o proceso de esterilización realizado.
+3. Haz clic en **Guardar**.
 
 
 

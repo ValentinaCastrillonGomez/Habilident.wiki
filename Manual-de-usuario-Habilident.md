@@ -205,8 +205,6 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 2. Buscar el parametro por el nombre 
 
-![image](https://github.com/user-attachments/assets/d4dc6c6e-d7ae-41fc-ae04-5211e01ffa6d)
-
 ![image](https://github.com/user-attachments/assets/17a12328-2f9b-4fbc-8f3e-64570d9693eb)
 
 

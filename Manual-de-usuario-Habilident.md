@@ -103,9 +103,9 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 4. Haz clic en **Guardar** para crear el rol.
 
-![image](https://github.com/user-attachments/assets/82824c9e-7a11-455d-a279-d0e08ecaafc6)
+![image](https://github.com/user-attachments/assets/5232d5b8-e025-4a2c-aed9-675dfe6f048b)
 
-### **Modificar un Usuario Existente**
+### **Modificar un Rol Existente**
 1. Accede a la lista de roles desde **Roles**.
 
 ![image](https://github.com/user-attachments/assets/e63df6a0-a517-49ca-9e53-d6a0828d2bcf)
@@ -118,7 +118,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ![image](https://github.com/user-attachments/assets/05c3b043-a7c5-4dfc-918c-09b083782c66)
 
-### **Eliminar un Usuario**
+### **Eliminar un Rol**
 1. Accede a la lista de roles desde **Roles**.
 
 ![image](https://github.com/user-attachments/assets/e63df6a0-a517-49ca-9e53-d6a0828d2bcf)
@@ -133,7 +133,53 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ---
 
-## **4. Gestión de Reportes y Documentos**
+## **3. Gestión de Parametros**
+
+### **Crear un Nuevo Parametro**
+1. En la barra de navegación, selecciona **Parametros**.
+
+![image](https://github.com/user-attachments/assets/13531f29-7dab-4a50-a858-f60d52c2c318)
+
+2. Haz clic en **Añadir parametro**.
+
+![image](https://github.com/user-attachments/assets/3a28fa2c-d845-4390-bbab-056656e8953b)
+
+3. Completa los campos requeridos.
+
+![image](https://github.com/user-attachments/assets/b9549d4a-79d2-4a0a-bde5-11d100a39720)
+
+4. Haz clic en **Guardar** para crear el parametro.
+
+![image](https://github.com/user-attachments/assets/6601db73-4f7b-4423-b23a-91f67ed58485)
+
+### **Modificar un Parametro Existente**
+1. Accede a la lista de paramteros desde **Parametros**.
+
+![image](https://github.com/user-attachments/assets/36248e31-25a6-47c0-ab64-8828426b6600)
+
+2. Busca el usuario que deseas modificar y haz clic en el ícono de **Actualizar**.
+
+![image](https://github.com/user-attachments/assets/662b25e1-f792-46ad-820e-83a8b8762f15)
+
+3. Realiza los cambios necesarios y haz clic en **Guardar**.
+
+![image](https://github.com/user-attachments/assets/2e017515-9f7f-4477-ba18-2c2b0b33e57f)
+
+### **Eliminar un Parametro**
+1. Accede a la lista de parametros desde **Parametros**.
+
+![image](https://github.com/user-attachments/assets/36248e31-25a6-47c0-ab64-8828426b6600)
+
+2. Haz clic en el ícono de **eliminar** junto al parametro que deseas eliminar.
+
+![image](https://github.com/user-attachments/assets/580e77e3-a970-4e16-a9de-bd877611a65e)
+
+3. Confirma la eliminación cuando se te solicite.
+
+![image](https://github.com/user-attachments/assets/f20f8587-5942-4c06-9731-333aa4933037)
+
+---
+
 
 ### **Generar un Reporte**
 1. En el menú de **Reportes**, selecciona el tipo de reporte que deseas generar (por ejemplo, **Reporte de Esterilización**).

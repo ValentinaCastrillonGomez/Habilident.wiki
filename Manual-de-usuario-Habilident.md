@@ -22,17 +22,21 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ### **Ingreso al sistema**
 1. Abre tu navegador web y navega a la URL del sistema.
-2. Ingresa tu **nombre de usuario** y **contraseña** en los campos correspondientes.
+2. Ingresa tu **correo electronico** y **contraseña** en los campos correspondientes.
+
+![image](https://github.com/user-attachments/assets/27991c02-6918-473f-b39d-073f9637cde8)
+
 3. Haz clic en el botón **Iniciar sesión**.
+
+![image](https://github.com/user-attachments/assets/5cd40909-64d4-4c37-80a7-598220755417)
+
 4. Si tus datos son correctos, serás redirigido a la página principal del sistema.
 
-### **Recuperación de Contraseña**
-Si has olvidado tu contraseña, sigue estos pasos:
-1. En la página de inicio de sesión, haz clic en el enlace **¿Olvidaste tu contraseña?**.
-2. Ingresa tu **correo electrónico** registrado.
-3. Recibirás un correo con un enlace para restablecer tu contraseña.
+![image](https://github.com/user-attachments/assets/c3b8197f-980f-4a36-9925-fcbc3c19c2ba)
 
----
+5. Si deseas salir de la aplicaición debe seleccionar el botón **Cerrar Sesión** y redireccionara a la ventana de inicio. 
+
+![image](https://github.com/user-attachments/assets/41838a1e-fd74-49d0-91ec-2dfee9d8f78b)
 
 ## **2. Gestión de Usuarios**
 

@@ -109,7 +109,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 3. Completa los campos requeridos.
 
-![image](https://github.com/user-attachments/assets/3b5dac77-64df-4833-b537-a304ddef6860)
+![image](https://github.com/user-attachments/assets/a8bf46b6-1daa-4f1b-8c9d-c6375c235fbd)
 
 4. Haz clic en **Guardar** para crear el rol.
 
@@ -143,7 +143,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ### **Buscar un Rol**
 
-1. Accede a la lista de usuarios desde **Usuarios**.
+1. Accede a la lista de roles desde **Roles**.
 
 ![image](https://github.com/user-attachments/assets/e63df6a0-a517-49ca-9e53-d6a0828d2bcf)
 
@@ -210,7 +210,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ---
 
-## **5. Gestión de Formatos **
+## **5. Gestión de Formatos**
 
 ### **Generar un Formato**
 1. En el menú seleccionar **Formatos**.
@@ -247,7 +247,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 
 ![image](https://github.com/user-attachments/assets/8eceff20-4df8-49b7-9d1a-1e7a222f938a)
 
-3. Selecciono el boton *Guardar** con las nuevas modificaciones del formato
+3. Selecciono el boton **Guardar** con las nuevas modificaciones del formato
 
 ![image](https://github.com/user-attachments/assets/8eceff20-4df8-49b7-9d1a-1e7a222f938a)
 
@@ -323,7 +323,7 @@ Bienvenido a Habilident, el software diseñado para ayudar a la habilitación de
 ![image](https://github.com/user-attachments/assets/38dad62f-b5b2-403b-bb20-0def587abbc1)
 
 
-2. Selecciona el formato en que deseas exportarlo PDF.
+2. Selecciona el formato en que deseas exportarlo PDF y haz clic en el botón *Imprimir*
 
 ---
 

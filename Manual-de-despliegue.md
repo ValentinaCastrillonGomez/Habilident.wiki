@@ -39,17 +39,19 @@ Inicia el servidor en modo producción:
 **npm run start:prod**
 
 Verifica que el backend está corriendo visitando **http://localhost:3000** o el puerto configurado.
-Configuración del Frontend (Angular)
 
-## Construcción de la Aplicación Angular
+
+## Configuración del Frontend (Angular)
+
+Construcción de la Aplicación Angular
 
 Instala las dependencias necesarias:
 
-npm install
+**npm install**
 
 Configura las variables de entorno de producción en:
 
-src/environments/environment.ts
+**src/environments/environment.ts**
 
 export const environment = {
   BASE_URL: '', // Asegúrate de que esta URL coincida con la del backend.
@@ -58,7 +60,7 @@ export const environment = {
 
 Construye la aplicación Angular para producción:
 
-npm run build
+**npm run build**
 
 Esto generará una carpeta dist con los archivos estáticos optimizados para producción.
 
@@ -69,12 +71,12 @@ Puedes utilizar Nginx para servir los archivos estáticos de Angular:
 
 Instalar Nginx si no lo tienes:
 
-sudo apt update
-sudo apt install nginx
+**sudo apt update**
+**sudo apt install nginx**
 
 Configura un nuevo bloque de servidor en Nginx para tu aplicación:
 
-sudo nano /etc/nginx/sites-available/default
+**sudo nano /etc/nginx/sites-available/default**
 
 Dentro del archivo de configuración, añade la siguiente configuración:
 
@@ -102,12 +104,12 @@ server {
 
 Reinicia Nginx para aplicar los cambios:
 
-sudo systemctl restart nginx
+**sudo systemctl restart nginx**
 
 
 ## Prueba y Verificación
 
-Abre un navegador y visita http://tu_dominio.com para asegurarte de que la aplicación Angular está siendo servida correctamente.
+Abre un navegador y visita **http://tu_dominio.com** para asegurarte de que la aplicación Angular está siendo servida correctamente.
 
 Prueba también las rutas del backend mediante las APIs expuestas (por ejemplo, http://tu_dominio.com/api).
 
@@ -116,9 +118,9 @@ Prueba también las rutas del backend mediante las APIs expuestas (por ejemplo, 
 Para el backend y el frontend:
 Navega al directorio del backend y frontend, actualiza el código desde el repositorio, instala las nuevas dependencias y reinicia el servicio.
 
-git pull origin main
-npm install
-npm run build
+**git pull origin main**
+**npm install**
+**npm run build**
 
 Verifica nuevamente que tanto el frontend como el backend estén funcionando correctamente.
 

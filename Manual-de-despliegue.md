@@ -10,7 +10,7 @@ Antes de comenzar, asegúrate de tener instalados los siguientes elementos en tu
 Clona el repositorio del proyecto:
 
 ```bash
-git clone https://github.com/ValentinaCastrillonGomez/Habilident
+git clone https://github.com/ValentinaCastrillonGomez/Habilident.
 
 --
 ## Configuración del Backend (NestJS)

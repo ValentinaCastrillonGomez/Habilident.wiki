@@ -12,7 +12,7 @@ Clona el repositorio del proyecto:
 ```bash
 git clone https://github.com/ValentinaCastrillonGomez/Habilident
 
-
+--
 ## Configuración del Backend (NestJS)
 
 Configuración del Entorno

@@ -21,12 +21,12 @@ Sobre la carpeta backend instala las dependencias necesarias:
 
 Configura las variables de entorno en un archivo .env en la raíz del proyecto (estas variables deben incluir la configuración de la base de datos, el puerto de la aplicación y cualquier otro dato sensible):
 
-**MONGO_URI=** #url de la base de datos
-**SECRET_KEY=** #clave de encriptación de los token de acceso
-**ORIGIN_HOST=** #dominio donde estará desplegado el frontend
-**EMAIL_HOST=** #dominio del servidor de correos
-**EMAIL_USERNAME=** #correo desde donde se envían las notificaciones
-**EMAIL_PASSWORD=** #contraseña del correo
+MONGO_URI= #url de la base de datos
+SECRET_KEY= #clave de encriptación de los token de acceso
+ORIGIN_HOST= #dominio donde estará desplegado el frontend
+EMAIL_HOST= #dominio del servidor de correos
+EMAIL_USERNAME= #correo desde donde se envían las notificaciones
+EMAIL_PASSWORD= #contraseña del correo
 
 Construcción y Ejecución del Backend
 

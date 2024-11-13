@@ -4,9 +4,13 @@
 ## Requisitos Previos
 Antes de comenzar, asegúrate de tener instalados los siguientes elementos en tu servidor de despliegue:
 
-Node.js y npm (versión recomendada 20.x o superior para NestJS y Angular).
-MongoDB para la base de datos ya que la aplicación lo requiere.
-Clona el repositorio del proyecto https://github.com/ValentinaCastrillonGomez/Habilident
+- **Node.js** y **npm** (versión recomendada 20.x o superior para NestJS y Angular).
+- **MongoDB** para la base de datos ya que la aplicación lo requiere.
+
+Clona el repositorio del proyecto:
+
+```bash
+git clone https://github.com/ValentinaCastrillonGomez/Habilident
 
 
 ## Configuración del Backend (NestJS)

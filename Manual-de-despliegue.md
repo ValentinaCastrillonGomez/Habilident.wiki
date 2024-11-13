@@ -32,13 +32,13 @@ Construcción y Ejecución del Backend
 
 Construye el proyecto de NestJS para producción:
 
-npm run build
+**npm run build**
 
 Inicia el servidor en modo producción:
 
-npm run start:prod
+**npm run start:prod**
 
-Verifica que el backend está corriendo visitando http://localhost:3000 o el puerto configurado.
+Verifica que el backend está corriendo visitando **http://localhost:3000** o el puerto configurado.
 Configuración del Frontend (Angular)
 
 ## Construcción de la Aplicación Angular

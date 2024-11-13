@@ -1,7 +1,7 @@
 # Manual de Despliegue de una Aplicación HabiliDent
 
 
-** Requisitos Previos
+## Requisitos Previos
 Antes de comenzar, asegúrate de tener instalados los siguientes elementos en tu servidor de despliegue:
 
 Node.js y npm (versión recomendada 20.x o superior para NestJS y Angular).
@@ -9,7 +9,7 @@ MongoDB para la base de datos ya que la aplicación lo requiere.
 Clona el repositorio del proyecto https://github.com/ValentinaCastrillonGomez/Habilident
 
 
-** Configuración del Backend (NestJS)
+## Configuración del Backend (NestJS)
 
 Configuración del Entorno
 
@@ -39,7 +39,7 @@ npm run start:prod
 Verifica que el backend está corriendo visitando http://localhost:3000 o el puerto configurado.
 Configuración del Frontend (Angular)
 
-** Construcción de la Aplicación Angular
+## Construcción de la Aplicación Angular
 
 Instala las dependencias necesarias:
 
@@ -103,13 +103,13 @@ Reinicia Nginx para aplicar los cambios:
 sudo systemctl restart nginx
 
 
-** Prueba y Verificación
+## Prueba y Verificación
 
 Abre un navegador y visita http://tu_dominio.com para asegurarte de que la aplicación Angular está siendo servida correctamente.
 
 Prueba también las rutas del backend mediante las APIs expuestas (por ejemplo, http://tu_dominio.com/api).
 
-** Actualización y Despliegue de Nuevas Versiones
+## Actualización y Despliegue de Nuevas Versiones
 
 Para el backend y el frontend:
 Navega al directorio del backend y frontend, actualiza el código desde el repositorio, instala las nuevas dependencias y reinicia el servicio.
